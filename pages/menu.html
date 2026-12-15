@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Daftar menu kopi, cemilan, bakmi, dan best seller di Mura Bakmi &amp; Kopi.">
+  <title>Daftar Menu | Mura Bakmi &amp; Kopi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+
+  <header class="site-header">
+    <nav class="container navbar" aria-label="Navigasi utama">
+      <a class="navbar__brand" href="../index.html" aria-label="Mura Bakmi &amp; Kopi - Beranda">
+        <img class="navbar__logo" src="../assets/images/logo-mura.webp" alt="Logo Mura Bakmi &amp; Kopi">
+      </a>
+      <ul class="navbar__menu">
+        <li><a class="navbar__link" href="../index.html">Beranda</a></li>
+        <li><a class="navbar__link" href="about.html">Tentang</a></li>
+        <li><a class="navbar__link navbar__link--active" href="menu.html" aria-current="page">Menu</a></li>
+        <li><a class="navbar__link" href="contact.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="menu-page" aria-labelledby="daftar-menu-title">
+      <div class="container">
+        <h1 id="daftar-menu-title" class="menu-page__title">Daftar menu</h1>
+
+        <div class="menu-filters" role="group" aria-label="Filter kategori menu">
+          <button class="menu-filter menu-filter--active" type="button" data-filter="semua" aria-pressed="true">Semua</button>
+          <button class="menu-filter" type="button" data-filter="kopi" aria-pressed="false">Kopi</button>
+          <button class="menu-filter" type="button" data-filter="cemilan" aria-pressed="false">Cemilan</button>
+          <button class="menu-filter" type="button" data-filter="bakmi" aria-pressed="false">Bakmi</button>
+          <button class="menu-filter" type="button" data-filter="best-seller" aria-pressed="false">Best Seller</button>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card" data-category="bakmi best-seller">
+            <img class="menu-card__image" src="../assets/images/menu/bakmi-beef-smoky.jpg" alt="Bakmi Beef Smoky">
+            <h2 class="menu-card__title">Bakmi Beef Smoky</h2>
+            <p class="menu-card__price">Rp. 22.000</p>
+            <span class="menu-card__badge">
+              <svg class="menu-card__star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+              Best Seller
+            </span>
+          </article>
+
+          <article class="menu-card" data-category="cemilan best-seller">
+            <img class="menu-card__image" src="../assets/images/menu/tiramisu-cake.jpg" alt="Tiramisu Cake">
+            <h2 class="menu-card__title">Tiramisu Cake</h2>
+            <p class="menu-card__price">Rp. 22.000</p>
+            <span class="menu-card__badge">
+              <svg class="menu-card__star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+              Best Seller
+            </span>
+          </article>
+
+          <article class="menu-card" data-category="kopi best-seller">
+            <img class="menu-card__image" src="../assets/images/menu/es-kopi-mura.jpg" alt="Es Kopi Mura">
+            <h2 class="menu-card__title">Es Kopi Mura</h2>
+            <p class="menu-card__price">Rp. 22.000</p>
+            <span class="menu-card__badge">
+              <svg class="menu-card__star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+              Best Seller
+            </span>
+          </article>
+
+          <article class="menu-card" data-category="cemilan best-seller">
+            <img class="menu-card__image" src="../assets/images/menu/brownise-escream.jpg" alt="Brownise EsCream">
+            <h2 class="menu-card__title">Brownise EsCream</h2>
+            <p class="menu-card__price">Rp. 22.000</p>
+            <span class="menu-card__badge">
+              <svg class="menu-card__star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+              Best Seller
+            </span>
+          </article>
+
+          <article class="menu-card" data-category="bakmi best-seller">
+            <img class="menu-card__image" src="../assets/images/menu/nasi-asap-sapi.jpg" alt="Nasi Asap Sapi">
+            <h2 class="menu-card__title">Nasi Asap Sapi</h2>
+            <p class="menu-card__price">Rp. 22.000</p>
+            <span class="menu-card__badge">
+              <svg class="menu-card__star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+              Best Seller
+            </span>
+          </article>
+
+          <article class="menu-card" data-category="bakmi best-seller">
+            <img class="menu-card__image" src="../assets/images/menu/bakmi-kari-ori.jpg" alt="Bakmi Kari Ori">
+            <h2 class="menu-card__title">Bakmi Kari Ori</h2>
+            <p class="menu-card__price">Rp. 22.000</p>
+            <span class="menu-card__badge">
+              <svg class="menu-card__star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+              Best Seller
+            </span>
+          </article>
+
+          <article class="menu-card" data-category="kopi best-seller">
+            <img class="menu-card__image" src="../assets/images/menu/kopi-latte-art.jpg" alt="Kopi Latte ART">
+            <h2 class="menu-card__title">Kopi Latte ART</h2>
+            <p class="menu-card__price">Rp. 22.000</p>
+            <span class="menu-card__badge">
+              <svg class="menu-card__star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+              Best Seller
+            </span>
+          </article>
+
+          <article class="menu-card" data-category="cemilan best-seller">
+            <img class="menu-card__image" src="../assets/images/menu/bakso-goreng.jpg" alt="Bakso Goreng">
+            <h2 class="menu-card__title">Bakso Goreng</h2>
+            <p class="menu-card__price">Rp. 22.000</p>
+            <span class="menu-card__badge">
+              <svg class="menu-card__star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+              Best Seller
+            </span>
+          </article>
+        </div>
+
+        <div class="menu-dots" aria-label="Halaman menu">
+          <button class="menu-dot menu-dot--active" type="button" aria-label="Halaman 1" aria-current="true"></button>
+          <button class="menu-dot" type="button" aria-label="Halaman 2" aria-current="false"></button>
+          <button class="menu-dot" type="button" aria-label="Halaman 3" aria-current="false"></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/menu.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,323 @@
+/* ==========================================================================
+   Reusable UI Components: Button, Card, Badge, Form, Reveal & Floating UI
+   ========================================================================== */
+
+/* Skip Link (Aksesibilitas) */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  padding: 0.75rem 1.15rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-hero-blue);
+  color: var(--color-text-inverse);
+  font-weight: 600;
+  z-index: 400;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+/* Focus Visible Global */
+:is(a, button, input, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-hero-blue);
+  outline-offset: 3px;
+}
+
+/* Buttons */
+.btn {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.82rem 1.65rem;
+  border-radius: var(--radius-full);
+  border: 1px solid transparent;
+  font-family: var(--font-heading);
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--transition-fast),
+    color var(--transition-fast),
+    border-color var(--transition-fast),
+    box-shadow var(--transition-base),
+    transform var(--transition-base);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .btn:hover {
+    transform: translateY(-2px);
+  }
+
+  .btn:active {
+    transform: translateY(0);
+  }
+}
+
+/* Subtle Shimmer Sweep on Primary Buttons */
+.btn--shimmer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgb(255 255 255 / 0.28) 50%,
+    transparent 80%
+  );
+  transform: translateX(-120%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .btn--shimmer::before {
+    transition: transform 650ms var(--ease-luxury);
+  }
+
+  .btn--shimmer:hover::before {
+    transform: translateX(120%);
+  }
+}
+
+.btn--primary {
+  background-color: var(--color-hero-blue);
+  color: var(--color-text-inverse);
+  box-shadow: 0 10px 24px rgb(5 79 150 / 0.22);
+}
+
+.btn--primary:hover {
+  background-color: var(--color-primary);
+  box-shadow: 0 14px 30px rgb(27 54 100 / 0.28);
+}
+
+.btn--gold {
+  background-color: var(--color-hero-blue);
+  color: #ffffff;
+  box-shadow: 0 10px 26px rgb(5 79 150 / 0.32);
+}
+
+.btn--gold:hover {
+  background-color: var(--color-primary);
+  box-shadow: 0 14px 32px rgb(27 54 100 / 0.38);
+}
+
+.btn--glass {
+  background-color: rgb(255 255 255 / 0.14);
+  border-color: rgb(255 255 255 / 0.36);
+  color: #ffffff;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.btn--glass:hover {
+  background-color: rgb(255 255 255 / 0.24);
+  border-color: rgb(255 255 255 / 0.65);
+}
+
+.btn--outline {
+  background-color: transparent;
+  border-color: #444444;
+  color: var(--color-text);
+}
+
+.btn--outline:hover {
+  background-color: var(--color-hero-blue);
+  border-color: var(--color-hero-blue);
+  color: var(--color-text-inverse);
+}
+
+.btn--mura {
+  background-color: var(--color-hero-blue);
+  border-color: var(--color-hero-blue);
+  color: #ffffff;
+  border-radius: var(--radius-full);
+  padding: 0.72rem 1.6rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.btn--mura:hover {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+/* Badge */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.85rem;
+  border-radius: var(--radius-full);
+  background-color: var(--color-accent-soft);
+  border: 1px solid #9ab9ee;
+  color: #1628b0;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Card */
+.card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  transition: box-shadow var(--transition-base),
+    border-color var(--transition-base),
+    transform var(--transition-base);
+}
+
+.card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-border-strong);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card:hover {
+    transform: translateY(-4px);
+  }
+}
+
+.card__image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-alt);
+  margin-bottom: var(--space-xs);
+}
+
+.card__title {
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--color-navy-deep);
+}
+
+.card__desc {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.card__price {
+  margin-top: auto;
+  padding-top: var(--space-xs);
+  font-weight: 700;
+  color: var(--color-hero-blue);
+}
+
+/* Form */
+.form {
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.form__group {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.form__label {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-navy-deep);
+}
+
+.form__input,
+.form__textarea {
+  width: 100%;
+  padding: 0.85rem 1.1rem;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background-color: var(--color-bg);
+  transition: border-color var(--transition-fast),
+    background-color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.form__input:focus,
+.form__textarea:focus {
+  outline: none;
+  background-color: #ffffff;
+  border-color: var(--color-hero-blue);
+  box-shadow: 0 0 0 4px rgb(21 74 138 / 0.12);
+}
+
+/* ==========================================================================
+   Scroll-Reveal Utility (Progressive Enhancement — safe if JS fails)
+   ========================================================================== */
+
+@media (prefers-reduced-motion: no-preference) {
+  .js-ready [data-reveal] {
+    opacity: 0;
+    transform: translateY(26px);
+    transition: opacity 720ms var(--ease-luxury), transform 720ms var(--ease-luxury);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+
+  .js-ready [data-reveal="scale"] {
+    opacity: 0;
+    transform: scale(0.96) translateY(18px);
+  }
+
+  .js-ready [data-reveal].is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ==========================================================================
+   Floating Back-to-Top Button
+   ========================================================================== */
+
+.back-to-top {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 90;
+  width: 3rem;
+  height: 3rem;
+  border-radius: var(--radius-full);
+  border: 1px solid rgb(255 255 255 / 0.25);
+  background-color: var(--color-hero-blue);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-md);
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(12px);
+  transition: opacity var(--transition-base),
+    transform var(--transition-base),
+    background-color var(--transition-fast);
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  background-color: var(--color-primary);
+}
+
+.back-to-top svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

@@ -1,0 +1,74 @@
+/* ==========================================================================
+   Design Tokens / CSS Variables (Warna Awal Mura Bakmi & Kopi + Efek Modern)
+   ========================================================================== */
+
+:root {
+  /* Warna Utama Brand Mura (kembali ke palet awal) */
+  --color-navy-deep: #1b3664;       /* Mura Navy (Logo) */
+  --color-primary: #1b3664;
+  --color-primary-hover: #13284b;
+  --color-hero-blue: #054f96;       /* Biru Utama Mura (#054F96 / #015293) */
+  --color-accent: #015293;
+  --color-accent-soft: #bfd7ff;     /* Biru Muda Badge Mura Collection */
+
+  /* Warna Kuning/Emas Bintang & Best Seller (sesuai mockup awal) */
+  --color-gold: #d9a426;
+  --color-gold-bright: #f5c518;
+  --color-gold-soft: #fdf1c7;
+  --color-gold-border: rgb(217 164 38 / 0.32);
+
+  /* Warna Netral & Latar Awal (Putih Bersih, Ice Lavender, Ice Blue) */
+  --color-bg: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f5f6fd;     /* Latar Section Ulasan (#F5F6FD) */
+  --color-surface-tinted: #f0f5f7;  /* Latar Section Hubungi Kami (#F0F5F7) */
+  --color-hero-bg: #2e3b50;
+  --color-border: #d4d4d4;
+  --color-border-strong: #767676;
+
+  /* Warna Teks Awal */
+  --color-text: #111111;
+  --color-text-muted: #666e7a;
+  --color-text-soft: #8a8a8a;
+  --color-text-inverse: #ffffff;
+
+  /* Tipografi */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-heading: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-xs: 0.78rem;
+  --text-sm: 0.9rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.5rem;
+  --text-2xl: clamp(1.85rem, 3.2vw, 2.65rem);
+
+  /* Spasi */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4.5rem;
+
+  /* Layout & Bentuk */
+  --container-max: 1180px;
+  --radius-sm: 0.65rem;
+  --radius-md: 1.15rem;
+  --radius-lg: 1.5rem;
+  --radius-hero: 1.75rem;
+  --radius-full: 9999px;
+
+  /* Bayangan Halus & Berlapis (dipertahankan) */
+  --shadow-xs: 0 1px 2px rgb(27 54 100 / 0.04);
+  --shadow-sm: 0 4px 16px rgb(27 54 100 / 0.06), 0 1px 3px rgb(27 54 100 / 0.04);
+  --shadow-md: 0 14px 36px rgb(27 54 100 / 0.12), 0 4px 12px rgb(27 54 100 / 0.06);
+  --shadow-lg: 0 24px 60px rgb(27 54 100 / 0.16), 0 8px 20px rgb(27 54 100 / 0.08);
+
+  /* Kurva Animasi (dipertahankan penuh) */
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: 220ms var(--ease-smooth);
+  --transition-base: 380ms var(--ease-luxury);
+  --transition-slow: 650ms var(--ease-luxury);
+}
